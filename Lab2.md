@@ -15,27 +15,27 @@ Assignment 2: Write a spark program with an interesting use case using text data
 
 Screen Shot:
 
-1. Input File 1:
+ 1. Input File 1:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/input1.PNG)
 
-2. Input File 2:
+ 2. Input File 2:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/input2.PNG)
 
-3. Program : 
+ 3. Program : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/program.PNG)
 
-4. Union Output : 
+ 4. Union Output : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/union_output.PNG)
 
-5. Intersection Output : 
+ 5. Intersection Output : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/intersection_output.PNG)
 
-6. Distinct Output : 
+ 6. Distinct Output : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/distinct_output.PNG)
 
@@ -45,3 +45,8 @@ Considering the input file 1 as input:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/MAPREDUCE.PNG)
 
+
+Bibilography:
+
+1. http://spark.apache.org/docs/latest/programming-guide.html 
+2. Class tutorial
