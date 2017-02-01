@@ -14,28 +14,27 @@ Assignment 2: Write a spark program with an interesting use case using text data
 **2. count:** Return the number of elements in the dataset.
 
 Screen Shot:
-
- 1. Input File 1:
+   Input File 1:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/input1.PNG)
 
- 2. Input File 2:
+ Input File 2:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/input2.PNG)
 
- 3. Program : 
+Program : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/program.PNG)
 
- 4. Union Output : 
+ Union Output : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/union_output.PNG)
 
- 5. Intersection Output : 
+ Intersection Output : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/intersection_output.PNG)
 
- 6. Distinct Output : 
+  Distinct Output : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab2/documentation/screenshots/distinct_output.PNG)
 
