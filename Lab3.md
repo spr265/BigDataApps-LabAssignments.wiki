@@ -6,4 +6,17 @@
 
 
 
-Video Used: [https://www.youtube.com/watch?v=BplPb7V-0ds](https://www.youtube.com/watch?v=BplPb7V-0ds)
+### Video Used:[https://www.youtube.com/watch?v=1-juEXcapWQ](https://www.youtube.com/watch?v=1-juEXcapWQ)
+### Key Frames detected:
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/keyFrames.PNG)
+
+### Annotation for Key Frames:
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/clarifai.PNG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/tagClarifai.PNG)
+
+### Summary
+
+
