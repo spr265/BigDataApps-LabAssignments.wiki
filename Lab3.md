@@ -34,6 +34,10 @@ Sample Data: [http://www.stat.ufl.edu/~winner/data/flysurv1.dat](http://www.stat
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/summary.PNG)
 
+Word Count of Tags for summary
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/wordcount.PNG)
+
 References:
 
 1. http://www.stat.ufl.edu/~winner/datasets.html
