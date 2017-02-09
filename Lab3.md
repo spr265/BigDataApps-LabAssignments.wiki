@@ -5,11 +5,15 @@
 
 ###Linear Regression Model:
 
+Sample Data Set: [http://www.stat.ufl.edu/~winner/data/lsd.dat](http://www.stat.ufl.edu/~winner/data/lsd.dat)
+
 With Training data 90% and test data 5%
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/linear.PNG)
 
 ###K means:
+
+Sample Data: [http://www.stat.ufl.edu/~winner/data/flysurv1.dat](http://www.stat.ufl.edu/~winner/data/flysurv1.dat)
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/kmean.PNG)
 
@@ -21,10 +25,18 @@ With Training data 90% and test data 5%
 
 ### Annotation for Key Frames:
 
+
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/clarifai.PNG)
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/tagClarifai.PNG)
 
 ### Summary
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab3/documentation/screenshot/summary.PNG)
+
+References:
+
+1. http://www.stat.ufl.edu/~winner/datasets.html
+2. Class Tutorials
 
 
