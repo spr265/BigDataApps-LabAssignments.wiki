@@ -7,6 +7,15 @@ The dataset considered are the fruits i.e., apple, banana, grapes, guava, orange
 
 Classification  is performed with accuracy of 82% and further for more accuracy more dataset values need to be included.
 
+### Accuracy : 0.8235294117647058
+### Confusion Matrix : 
+3.0  0.0  0.0  0.0  0.0  0.0  
+0.0  2.0  1.0  0.0  0.0  0.0  
+0.0  0.0  3.0  0.0  0.0  0.0  
+0.0  1.0  0.0  1.0  0.0  0.0  
+0.0  1.0  0.0  0.0  2.0  0.0  
+0.0  0.0  0.0  0.0  0.0  3.0  
+
 Input : 
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab4/documentation/screenshot/input.PNG)
