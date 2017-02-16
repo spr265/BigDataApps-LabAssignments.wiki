@@ -5,7 +5,7 @@
 
 The dataset considered are the fruits i.e., apple, banana, grapes, guava, orange, pineapple. This dataset is used for classfication of fruits and teaching kids in identifying the fruits. It can be used in education domain. Training the system can also cluster the bunch of fruits.
 
-Classification  is performed with accuracy of 82% and further for more accuracy more dataset values need to be included.
+Classification  is performed with accuracy of 82% as the data is collected in a way that all types of data are covered. All classification of fruits i.e., all types w.r.t colors and breeds are covered in input.
 
 ### Accuracy : 0.8235294117647058
 ### Confusion Matrix : 
