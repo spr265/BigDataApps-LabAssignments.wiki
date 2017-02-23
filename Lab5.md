@@ -36,7 +36,7 @@ Classification is performed with accuracy of 82% as the data is collected in a w
 
 Output : 
 
-https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab5/documentation/screenshots/histogram_output.PNG
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab5/documentation/screenshots/histogram_output.PNG)
 
 
 ## **Task2** : Testing the trainind data 
