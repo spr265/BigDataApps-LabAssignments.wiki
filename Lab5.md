@@ -66,8 +66,13 @@ As the images are not clear we can observe that they are not predicted correct.
 
 ## **Task3**
 
+Google Conversion Actions API:
+
+Creating the intents:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab5/documentation/screenshots/intents_googleAPI.PNG)
+
+Conversation using the google simulator:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab5/documentation/screenshots/simualtor_respose_googleAPI.PNG)
 
