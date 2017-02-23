@@ -68,6 +68,18 @@ As the images are not clear we can observe that they are not predicted correct.
 
 Google Conversion Actions API:
 
+Deploying the application to heroku
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab5/documentation/screenshots/heroku.PNG)
+
+Checking the webhook url:
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab5/documentation/screenshots/webhook.PNG)
+
+Enabling in api.in
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab5/documentation/screenshots/webhook_enable.PNG)
+
 Creating the intents:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab5/documentation/screenshots/intents_googleAPI.PNG)
