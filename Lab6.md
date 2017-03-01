@@ -8,7 +8,7 @@ Create   your   own   dataset   for   Image   Classification/Object   Detection 
 
 Extracting the features.txt and testfeatures.txt to be used for fuzzt model by usisng the Feature Extraction.
 
-![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/featureExtraction1.PNG)
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/featureExtraction.PNG)
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/featureExtraction2.PNG)
 
@@ -26,12 +26,19 @@ The accuracy is very less, so the system is not trained well. Only the second im
 0.0 1.0 0.0
 
 ### Output:
+
 Desicion Tree
+
 Accuracy:0.3333333333333333
+
 Precision:0.0
+
 FMeasure:0.0
+
 Recall:0.0
+
 Confusion Matrix:
+
 0.0  1.0  0.0  
 0.0  1.0  0.0  
 0.0  1.0  0.0  
@@ -52,11 +59,17 @@ The accuracy is very less, so the system is not trained well. Only the second im
 ### Output:
 
 Random Forest
+
 Accuracy:0.3333333333333333
+
 Precision:0.0
+
 FMeasure:0.0
+
 Recall:0.0
+
 Confusion Matrix:
+
 0.0  1.0  0.0  
 0.0  1.0  0.0  
 0.0  1.0  0.0  
