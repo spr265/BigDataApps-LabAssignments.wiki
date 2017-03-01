@@ -1,0 +1,48 @@
+                                             ## **Assignment 6**
+
+##Task 1:
+
+Create   your   own   dataset   for   Image   Classification/Object   Detection   Problem.   Handle   fuzzy classification/object  detection  task  using  at  least  two  classification  algorithms  (e.g.,  Decision  Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.
+
+**Feature Extraction**
+
+Extracting the features.txt and testfeatures.txt to be used for fuzzt model by usisng the Feature Extraction.
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/featureExtraction1.PNG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/featureExtraction2.PNG)
+
+
+**Decision Tree:**
+
+### Accuracy: 33%
+
+The accuracy is very less, so the system is not trained well. Only the second image is acccurate.
+
+### Confusion Matrix:
+
+0.0 1.0 0.0
+0.0 1.0 0.0
+0.0 1.0 0.0
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/DT1.PNG)
+
+**Random Forest**
+
+### Accuracy: 33%
+
+The accuracy is very less, so the system is not trained well. Only the second image is accurate.
+
+### Confusion Matrix:
+0.0 1.0 0.0
+0.0 1.0 0.0
+0.0 1.0 0.0
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/RF1.PNG)
+
+
+## Task 2
+
+Write an Android application  
+1)Image classification (fuzzy) and object detection through the Spark API  
+ 2)Image classification/object detection using Clarifei API https://www.clarifai.com/api 
