@@ -93,6 +93,8 @@ Step 2: Launching the application on android device.
 
 Step 3: Running the application to test the output.
 
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/onClick.PNG)
+
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/fuzzy1.PNG)
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/fuzzy2.PNG)
