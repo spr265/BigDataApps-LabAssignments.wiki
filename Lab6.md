@@ -106,4 +106,5 @@ Step 2: Select the image to fetch the tags using clarifai API.
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/clarifai1.jpg)
 
+
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/clarifai1.jpg)
