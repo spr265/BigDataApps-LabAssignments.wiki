@@ -96,3 +96,12 @@ Step 3: Running the application to test the output.
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/fuzzy1.PNG)
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/fuzzy2.PNG)
+
+## Clarifai Android Application
+
+Step 1: Launch the application
+Step 2: Select the image to fetch the tags using clarifai API.
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/clarifai1.jpg)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/clarifai1.jpg)
