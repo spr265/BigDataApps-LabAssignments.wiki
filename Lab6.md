@@ -81,4 +81,18 @@ Confusion Matrix:
 
 Write an Android application  
 1)Image classification (fuzzy) and object detection through the Spark API  
- 2)Image classification/object detection using Clarifei API https://www.clarifai.com/api 
+2)Image classification/object detection using Clarifei API https://www.clarifai.com/api 
+
+Running the Android application for object detection in android.
+
+Step 1: Running the server
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/serverStarted.PNG)
+
+Step 2: Launching the application on android device.
+
+Step 3: Running the application to test the output.
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/fuzzy1.PNG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab6/documentation/screenshot/fuzzy2.PNG)
