@@ -8,6 +8,8 @@ TensorFlow is an open source software library for numerical computation using da
 
 ###** Linear Progression using Tensor Flow**:
 
+### Data Set: -2,5,890
+
 ### Source Code:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab7/documentation/screenshot/code2.JPG)
@@ -22,11 +24,15 @@ Testing cost is
 
 ### **Plot training cost using Matplotlib in python**
 
+### Data Set: -2,2,101
+
 ### Source Code:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab7/documentation/screenshot/code3.JPG)
 
 ### Output:
+
+A linear regression line plotted.
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab7/documentation/screenshot/sujitha1.png)
 
