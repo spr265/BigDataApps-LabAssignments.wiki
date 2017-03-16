@@ -86,3 +86,8 @@ http://yann.lecun.com/exdb/mnist/
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab8/documentation/screenshot/Screenshot_20170314-212242.png)
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab8/documentation/screenshot/Screenshot_20170314-212237.png)
+
+##References:
+1. [https://www.youtube.com/watch?v=FtxpjxFi2vk/](http://yann.lecun.com/exdb/mnist/)
+2. [http://yann.lecun.com/exdb/mnist/](http://yann.lecun.com/exdb/mnist/)
+3. [https://github.com/byavallone/googleVR](https://github.com/byavallone/googleVR)
