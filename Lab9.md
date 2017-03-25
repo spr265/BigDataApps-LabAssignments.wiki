@@ -37,6 +37,8 @@ Step2: Start Local Host
 
 Step3: Deploy Genie in api.ai and add webhook URL
 
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab9/documentation/screenshot/webhook.JPG)
+
 Step4: Start web Stimulator
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab9/documentation/screenshot/webstimulator1.JPG)
