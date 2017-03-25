@@ -52,6 +52,8 @@ Step5: Verifying of images based on groups
 
 Step 6: Intigrating with clarifai
 
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab9/documentation/screenshot/webstimulator3.JPG)
+
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab9/documentation/screenshot/clarifai2.JPG)
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab9/documentation/screenshot/clarifai3.JPG)
