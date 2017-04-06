@@ -61,6 +61,22 @@ In the below image only part of the predict is observed
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/screenshots/web/p4.JPG)
 
+## Integrating with google conversation API
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/convAPI/heroku.JPG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/convAPI/heroku_deploy.JPG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/convAPI/tomatoAPI.jpeg)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/convAPI/tomato.JPG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/convAPI/grapes.JPG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/convAPI/sampleResponse.JPG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/convAPI/watermelon.JPG)
+
 ## Source: [https://www.dropbox.com/home/BigData_Assi10_Source](https://www.dropbox.com/home/BigData_Assi10_Source)
 
 
