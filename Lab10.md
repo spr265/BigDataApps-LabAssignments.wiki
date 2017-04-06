@@ -24,7 +24,7 @@ I am training the system for three datasets i.e., **Tomato, grapes, watermelon**
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/screenshots/retrain/sampleImage.JPG)
 
-** Scored Obtained**:
+**Scored Obtained**:
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab10/documentation/screenshots/retrain/scores.JPG)
 
