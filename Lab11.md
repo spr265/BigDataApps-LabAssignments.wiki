@@ -96,4 +96,4 @@ Displaying the hidden images in the web simulator for user.
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab11/documentation/screenshot/task2/fruitspage.JPG)
 
-# Source Folder: https://www.dropbox.com/home/BigData_Assi11_Source
+
