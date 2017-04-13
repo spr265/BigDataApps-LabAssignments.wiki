@@ -90,9 +90,11 @@ Step7: Checking to preview the images trained.
 
 ## Task3: Using the google conversation application for project.
 
-Displaying the hidden images in the web simulator for user.
+Displaying the hidden images in the web simulator for user in each level.
 
-![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab11/documentation/screenshot/task2/fruitsSimulator.JPG)
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab11/documentation/screenshot/task2/HiddenHurdles.JPG)
+
+![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab11/documentation/screenshot/task2/HintsLevel3.JPG)
 
 ![](https://github.com/sujithaPuthana/BigDataApps-Spring2016-LabAssignments/blob/master/Lab11/documentation/screenshot/task2/fruitspage.JPG)
 
