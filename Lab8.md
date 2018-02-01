@@ -1,6 +1,6 @@
                                                    # ASSIGNMENT 8
 
-## **Task1: TensorFlow Programming**
+## **Task1: TensorFlow Programming** 
 
 **Dataset:** Downloaded from below website
 http://yann.lecun.com/exdb/mnist/
