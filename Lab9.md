@@ -1,7 +1,6 @@
  #                                           **ASSIGNMENT - 9**
 
-## Task 1: Tesnorflow 
-
+## Task 1: Tesnorflow
 
 ### **Dataset:** 
 Pattern recognition methods on real-world data while spending minimal efforts on preprocessing and formatting.The MNIST database was constructed from NIST's Special Database 3 and Special Database 1 which contain binary images of handwritten digits. NIST originally designated SD-3 as their training set and SD-1 as their test set. However, SD-3 is much cleaner and easier to recognize than SD-1. The reason for this can be found on the fact that SD-3 was collected among Census Bureau employees, while SD-1 was collected among high-school students. Drawing sensible conclusions from learning experiments requires that the result be independent of the choice of training set and test among the complete set of samples. 
